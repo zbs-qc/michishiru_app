@@ -5,12 +5,12 @@ import { OidcStack } from '../lib/oidc-stack';
 
 /** デプロイ先の AWS 環境（dev / prod は同一アカウント内で共存する） */
 const env: cdk.Environment = {
-  account: '961308088333',
+  account: '664111151728',
   region: 'ap-northeast-1'
 };
 
 /** 信頼する GitHub リポジトリ */
-const githubRepo = 'zbs-nexus/michishiru_app';
+const githubRepo = 'zbs-qc/michishiru_app';
 
 const app = new cdk.App();
 
